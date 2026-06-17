@@ -1,0 +1,12 @@
+# KiCad generated files
+*-backups/
+*.lck
+\#auto_saved_files\#
+_autosave-*
+fp-info-cache
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
